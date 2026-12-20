@@ -1,4 +1,4 @@
 
     printf("Hello World\n"); 
     This is used to print something in c language
-    Printf("") is the Sy
+    Printf("") is the Syntax in c
